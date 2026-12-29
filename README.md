@@ -2,7 +2,7 @@
 
 **QA Engineer · Manual, API & Playwright Automation · ISO 27001:2022 · Open to international opportunities**
 
-I'm a QA engineer in Jakarta with 6+ years in IT and 3+ years in QA. I own release quality for web applications, lead evidence collection for ISO 27001:2022 audits, and build maintainable test suites with Playwright, Selenium, and Postman.
+I'm a QA engineer in Jakarta with 7+ years in IT and 4 years in QA. I own release quality for web applications, lead evidence collection for ISO 27001:2022 audits, and build maintainable test suites with Playwright, Selenium, and Postman.
 
 ## What I work on
 
@@ -32,20 +32,20 @@ Playwright · Selenium WebDriver + TestNG · pytest · Java + Maven · Postman �
 
 ## CV
 
-- English CV (PDF): aldiyantanjung.github.io/resume.pdf — two pages, ATS-friendly
-- Bahasa Indonesia CV (PDF): aldiyantanjung.github.io/resume_id.pdf — dua halaman
-- Portfolio site: aldiyantanjung.github.io — live, with the 22-second SauceDemo demo popup
+- English CV (PDF): <a href="https://aldiyantanjung.github.io/resume.pdf">aldiyantanjung.github.io/resume.pdf</a> — two pages, ATS-friendly
+- Bahasa Indonesia CV (PDF): <a href="https://aldiyantanjung.github.io/resume_id.pdf">aldiyantanjung.github.io/resume_id.pdf</a> — dua halaman
+- Portfolio site: <a href="https://aldiyantanjung.github.io/">aldiyantanjung.github.io</a> — live, with the 22-second SauceDemo demo popup
 
 ## Demo videos
 
-- QA E-Commerce: aldiyantanjung.github.io/?video=qa
-- SauceDemo UI v1: aldiyantanjung.github.io/?video=ui
-- SauceDemo UI v2: aldiyantanjung.github.io/?video=v2
-- API Test Automation: aldiyantanjung.github.io/?video=api
+- QA E-Commerce: <a href="https://aldiyantanjung.github.io/?video=qa">aldiyantanjung.github.io/?video=qa</a>
+- SauceDemo UI v1: <a href="https://aldiyantanjung.github.io/?video=ui">aldiyantanjung.github.io/?video=ui</a>
+- SauceDemo UI v2: <a href="https://aldiyantanjung.github.io/?video=v2">aldiyantanjung.github.io/?video=v2</a>
+- API Test Automation: <a href="https://aldiyantanjung.github.io/?video=api">aldiyantanjung.github.io/?video=api</a>
 
 ## Contact
 
-- LinkedIn: linkedin.com/in/aldiyanmt
-- GitHub: github.com/aldiyantanjung
-- Portfolio: aldiyantanjung.github.io
-- Email: aldiyanmt97@gmail.com
+- LinkedIn: <a href="https://www.linkedin.com/in/aldiyanmt/">linkedin.com/in/aldiyanmt</a>
+- GitHub: <a href="https://github.com/aldiyantanjung">github.com/aldiyantanjung</a>
+- Portfolio: <a href="https://aldiyantanjung.github.io/">aldiyantanjung.github.io</a>
+- Email: <a href="mailto:aldiyanmt97@gmail.com">aldiyanmt97@gmail.com</a>
